@@ -3,6 +3,7 @@ import Footer from "@/components/footer"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Phone, Mail, MapPin, Clock, ArrowRight } from "lucide-react"
+import { BOXING_SURCHARGE, formatKsh } from "@/lib/gym-info"
 import WomensFacility from "@/components/womens-facility"
 import MensFacility from "@/components/mens-facility"
 
@@ -47,7 +48,7 @@ export default function StartNowPage() {
             <div className="w-full md:w-1/2 relative">
               <div className="relative h-[400px] md:h-[500px] w-full overflow-hidden rounded-xl">
                 <Image
-                  src="/images/start.jpeg"
+                  src="/images/weights-area.jpg"
                   alt="The MeCCa Gym"
                   fill
                   className="object-cover rounded-xl z-0"
@@ -209,8 +210,8 @@ export default function StartNowPage() {
             <div className="bg-black p-6 rounded-xl border border-gray-800">
               <h3 className="text-xl font-bold mb-3 text-[#FF3366]">What amenities are included?</h3>
               <p className="text-gray-400">
-                All memberships include access to locker rooms, showers, and basic amenities. Premium and Elite
-                memberships include additional perks.
+                All memberships include full access to the gym equipment, weekly group classes and the locker rooms.
+                Boxing can be added for {formatKsh(BOXING_SURCHARGE)}/month.
               </p>
             </div>
 

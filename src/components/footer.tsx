@@ -1,6 +1,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react"
+import { HOURS } from "@/lib/gym-info"
 
 export default function Footer() {
   return (
@@ -129,9 +130,15 @@ export default function Footer() {
                 <span className="text-gray-400">info@themeccagym.com</span>
               </li>
               <li>
-                <h4 className="font-semibold mb-2">Hours:</h4>
-                <p className="text-gray-400">Mon-Fri: 5am - 10pm</p>
-                <p className="text-gray-400">Sat-Sun: 7am - 8pm</p>
+                <h4 className="font-semibold mb-2">Opening hours</h4>
+                <p className="text-sm font-semibold text-[#FF3366]">Ladies gym</p>
+                {HOURS.ladies.map((row) => (
+                  <p key={row.days} className="text-gray-400">{row.days}: {row.time}</p>
+                ))}
+                <p className="mt-2 text-sm font-semibold text-[#33CCCC]">Men&apos;s gym</p>
+                {HOURS.men.map((row) => (
+                  <p key={row.days} className="text-gray-400">{row.days}: {row.time}</p>
+                ))}
               </li>
             </ul>
           </div>

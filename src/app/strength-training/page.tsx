@@ -41,7 +41,7 @@ export default function WeightLiftingPage() {
             <div className="w-full md:w-1/2 relative">
   <div className="relative h-[400px] w-full overflow-hidden rounded-xl">
     <Image
-      src="/images/strength-training.jpeg"
+      src="/images/strength-floor.jpg"
       alt="Strength Training"
       fill
       className="object-cover rounded-xl z-0"

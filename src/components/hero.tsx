@@ -38,8 +38,9 @@ export default function Hero() {
           <div className="w-full md:w-1/2 relative">
   <div className="relative h-[400px] md:h-[500px] w-full overflow-hidden rounded-xl">
     <Image
-      src="/images/forside.jpeg?height=500&width=600"
-      alt="Gym Training"
+      src="/images/community.jpg"
+      alt="The MeCCa Gym members celebrating with certificates and medals"
+      sizes="(min-width: 768px) 50vw, 100vw"
       fill
       className="object-cover rounded-xl z-0"
       priority

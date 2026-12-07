@@ -2,6 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { MapPin, Clock, Phone, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { HOURS } from "@/lib/gym-info"
 
 export default function WomensFacility() {
   return (
@@ -9,8 +10,8 @@ export default function WomensFacility() {
     <div className="relative h-64 w-full">
       <div className="absolute inset-0 bg-gradient-to-r from-[#FF3366]/30 to-transparent z-10"></div>
       <Image
-        src="/images/womens.jpeg"
-        alt="Women's Gym Location"
+        src="/images/training-track.jpg"
+        alt="Sprint track and training area at The MeCCa women's gym"
         fill
         className="object-cover"
       />
@@ -36,8 +37,9 @@ export default function WomensFacility() {
           <Clock className="h-5 w-5 text-[#FF3366] mr-3 mt-1 flex-shrink-0" />
           <div>
             <h4 className="font-semibold mb-1">Hours</h4>
-            <p className="text-gray-400">Mon-Sat: 6am - 9:30pm</p>
-            <p className="text-gray-400">Sunday: Closed</p>
+            {HOURS.ladies.map((row) => (
+              <p key={row.days} className="text-gray-400">{row.days}: {row.time}</p>
+            ))}
           </div>
         </div>
         <div className="flex items-start">

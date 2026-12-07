@@ -2,6 +2,7 @@ import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Twitter, Youtube } from "lucide-react"
+import { HOURS } from "@/lib/gym-info"
 
 export default function ContactPage() {
   return (
@@ -57,8 +58,9 @@ export default function ContactPage() {
                   <div className="flex items-start">
                     <Clock className="h-5 w-5 text-[#FF3366] mr-3 mt-1 flex-shrink-0" />
                     <div>
-                      <p className="text-gray-300">Mon-Sat: 6am - 9:30pm</p>
-                      <p className="text-gray-300">Sunday: Closed</p>
+                      {HOURS.ladies.map((row) => (
+                        <p key={row.days} className="text-gray-300">{row.days}: {row.time}</p>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -83,8 +85,9 @@ export default function ContactPage() {
                   <div className="flex items-start">
                     <Clock className="h-5 w-5 text-[#33CCCC] mr-3 mt-1 flex-shrink-0" />
                     <div>
-                      <p className="text-gray-300">Mon-Sat: 5:40am - 10:30pm</p>
-                      <p className="text-gray-300">Sunday: 8:30am - 6pm</p>
+                      {HOURS.men.map((row) => (
+                        <p key={row.days} className="text-gray-300">{row.days}: {row.time}</p>
+                      ))}
                     </div>
                   </div>
                 </div>

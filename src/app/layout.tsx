@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'The MeCCa Gym',
-  description: 'Where fitness meets community',
+  description: 'Separate ladies and men\'s gyms in Eastleigh, Nairobi. Strength training, aerobics and boxing. Memberships from Ksh 4,000/month.',
 }
 
 export default function RootLayout({

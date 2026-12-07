@@ -40,8 +40,8 @@ export default function AerobicsPage() {
             <div className="w-full md:w-1/2 relative">
               <div className="relative h-[400px] w-full overflow-hidden rounded-xl">
                 <Image
-                  src="/images/aerobics.jpeg"
-                  alt="Aerobics Class"
+                  src="/images/cardio-area.jpg"
+                  alt="Treadmills and cross trainers in the cardio area"
                   fill
                   className="object-cover rounded-xl z-0"
                   priority

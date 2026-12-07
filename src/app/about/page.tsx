@@ -28,7 +28,7 @@ export default function AboutPage() {
               <div className="relative h-[400px] md:h-[500px] w-full overflow-hidden rounded-xl">
                 <div className="absolute inset-0 bg-gradient-to-r from-[#FF3366]/20 to-[#33CCCC]/20 mix-blend-overlay z-10 rounded-xl"></div>
                 <Image
-                  src="/images/about.jpeg"
+                  src="/images/community.jpg"
                   alt="The MeCCa Gym"
                   fill
                   className="object-cover rounded-xl"
@@ -58,8 +58,8 @@ export default function AboutPage() {
             <div className="relative h-[400px] overflow-hidden rounded-xl">
               <div className="absolute inset-0 bg-gradient-to-r from-[#FF3366]/20 to-transparent mix-blend-overlay z-10 rounded-xl"></div>
               <Image
-                src="/placeholder.svg?height=400&width=600"
-                alt="Gym Founding"
+                src="/images/training-track.jpg"
+                alt="Training area at The MeCCa Gym"
                 fill
                 className="object-cover rounded-xl"
               />
