@@ -41,6 +41,9 @@ export default function Navbar() {
             {/* <Link href="/about" className="text-white hover:text-[#FF3366] transition-colors">
               About
             </Link> */}
+            <Link href="/gallery" className="text-white hover:text-[#FF3366] transition-colors">
+              Gallery
+            </Link>
             <Link href="/contact" className="text-white hover:text-[#FF3366] transition-colors">
               Contact
             </Link>
@@ -100,6 +103,13 @@ export default function Navbar() {
             >
               About
             </Link> */}
+            <Link
+              href="/gallery"
+              className="text-white hover:text-[#FF3366] py-2 transition-colors"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Gallery
+            </Link>
             <Link
               href="/contact"
               className="text-white hover:text-[#FF3366] py-2 transition-colors"

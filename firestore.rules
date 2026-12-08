@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Public gallery: anyone can read published events, only admins see drafts and can change.
+    match /events/{eventId} {
+      allow read: if resource.data.published == true || isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.date is string
+        && request.resource.data.images is list;
+      allow delete: if isAdmin();
+    }
+
+    // Admin emails (doc ID = lowercase email), used by "forgot password".
+    // Single lookups only – the list itself can't be read.
+    match /adminEmails/{email} {
+      allow get: if true;
+      allow list: if false;
+      allow write: if isAdmin();
+    }
+
+    // Admins manage other admins from /admin. Nobody can remove themselves
+    // (prevents locking everyone out by accident).
+    match /admins/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
+      allow create, update: if isAdmin();
+      allow delete: if isAdmin() && request.auth.uid != uid;
+    }
+  }
+}

@@ -16,17 +16,17 @@ export default function Locations() {
             </span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            The MeCCa Gym offers dedicated facilities for both women and men, each designed to provide the optimal
+            The MeCCa Gym offers dedicated facilities for both men and women, each designed to provide the optimal
             training environment for our members.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
-          {/* Women's Location */}
-        <WomensFacility/>
-
           {/* Men's Location */}
         <MensFacility />
+
+          {/* Women's Location */}
+        <WomensFacility/>
         </div>
       </div>
     </section>

@@ -2,6 +2,7 @@ import { Check, Clock, PlusCircle } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { BOXING_SURCHARGE, HOURS, PRICES, formatKsh, savings, type HoursRow, type PricePlan } from "@/lib/gym-info"
+import LatestPhotos from "./latest-photos"
 
 type PlanCardProps = {
   title: string
@@ -103,20 +104,22 @@ export default function Membership() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-4">
           <PlanCard
-            title="Ladies Membership"
-            tagline="Strong women lift each other — and themselves."
-            plans={PRICES.ladies}
-            hours={HOURS.ladies}
-            accent="#FF3366"
-          />
-          <PlanCard
             title="Men's Membership"
             tagline="Discipline is the bridge between goals and gains."
             plans={PRICES.men}
             hours={HOURS.men}
             accent="#33CCCC"
           />
+          <PlanCard
+            title="Ladies Membership"
+            tagline="Strong women lift each other — and themselves."
+            plans={PRICES.ladies}
+            hours={HOURS.ladies}
+            accent="#FF3366"
+          />
         </div>
+
+        <LatestPhotos />
       </div>
     </section>
   )
