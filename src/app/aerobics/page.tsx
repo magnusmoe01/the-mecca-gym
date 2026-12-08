@@ -1,6 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Activity, Heart, Flame, Clock, Users } from 'lucide-react'
@@ -39,7 +39,7 @@ export default function AerobicsPage() {
             </div>
             <div className="w-full md:w-1/2 relative">
               <div className="relative h-[400px] w-full overflow-hidden rounded-xl">
-                <Image
+                <LoadingImage
                   src="/images/cardio-area.jpg"
                   alt="Treadmills and cross trainers in the cardio area"
                   fill

@@ -1,6 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Clock, Users, Dumbbell, Award, ArrowRight } from 'lucide-react'
@@ -40,7 +40,7 @@ export default function WeightLiftingPage() {
             </div>
             <div className="w-full md:w-1/2 relative">
   <div className="relative h-[400px] w-full overflow-hidden rounded-xl">
-    <Image
+    <LoadingImage
       src="/images/strength-floor.jpg"
       alt="Strength Training"
       fill

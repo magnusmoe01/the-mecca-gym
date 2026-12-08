@@ -1,4 +1,4 @@
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import Link from "next/link"
 import { MapPin, Clock, Phone, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -9,7 +9,7 @@ export default function MensFacility() {
     <div className="bg-black rounded-xl overflow-hidden border border-gray-800 hover:border-[#33CCCC] transition-all duration-300 group">
     <div className="relative h-64 w-full">
       <div className="absolute inset-0 bg-gradient-to-r from-[#33CCCC]/30 to-transparent z-10"></div>
-      <Image
+      <LoadingImage
         src="/images/weights-area.jpg"
         alt="Dumbbell rack and benches at The MeCCa men's gym"
         fill

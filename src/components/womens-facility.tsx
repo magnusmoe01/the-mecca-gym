@@ -1,4 +1,4 @@
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import Link from "next/link"
 import { MapPin, Clock, Phone, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -9,7 +9,7 @@ export default function WomensFacility() {
     <div className="bg-black rounded-xl overflow-hidden border border-gray-800 hover:border-[#FF3366] transition-all duration-300 group">
     <div className="relative h-64 w-full">
       <div className="absolute inset-0 bg-gradient-to-r from-[#FF3366]/30 to-transparent z-10"></div>
-      <Image
+      <LoadingImage
         src="/images/training-track.jpg"
         alt="Sprint track and training area at The MeCCa women's gym"
         fill

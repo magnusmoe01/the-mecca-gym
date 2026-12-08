@@ -1,6 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import { Button } from "@/components/ui/button"
 import { Phone, Mail, MapPin, Clock, ArrowRight } from "lucide-react"
 import { BOXING_SURCHARGE, formatKsh } from "@/lib/gym-info"
@@ -47,7 +47,7 @@ export default function StartNowPage() {
        
             <div className="w-full md:w-1/2 relative">
               <div className="relative h-[400px] md:h-[500px] w-full overflow-hidden rounded-xl">
-                <Image
+                <LoadingImage
                   src="/images/weights-area.jpg"
                   alt="The MeCCa Gym"
                   fill

@@ -3,6 +3,7 @@
 import { useEffect } from "react"
 import { ChevronLeft, ChevronRight, X } from "lucide-react"
 import type { GalleryImage } from "@/lib/gallery"
+import { LoadingImg } from "@/components/loading-image"
 
 type Props = {
   images: GalleryImage[]
@@ -71,13 +72,14 @@ export default function Lightbox({ images, index, title, onChange, onClose }: Pr
         </>
       )}
 
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={images[index].url}
-        alt={`${title} – photo ${index + 1}`}
-        className="max-h-[85vh] max-w-[90vw] object-contain"
-        onClick={(e) => e.stopPropagation()}
-      />
+      <div className="relative flex items-center justify-center min-h-[200px] min-w-[200px]" onClick={(e) => e.stopPropagation()}>
+        <LoadingImg
+          key={images[index].url}
+          src={images[index].url}
+          alt={`${title} – photo ${index + 1}`}
+          className="max-h-[85vh] max-w-[90vw] object-contain"
+        />
+      </div>
 
       <p className="absolute bottom-4 text-gray-400 text-sm">
         {title} · {index + 1} / {images.length}

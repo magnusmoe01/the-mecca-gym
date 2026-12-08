@@ -1,4 +1,4 @@
-import Image from "next/image"
+import { LoadingImage } from "@/components/loading-image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 
@@ -37,7 +37,7 @@ export default function Hero() {
           </div>
           <div className="w-full md:w-1/2 relative">
   <div className="relative h-[400px] md:h-[500px] w-full overflow-hidden rounded-xl">
-    <Image
+    <LoadingImage
       src="/images/community.jpg"
       alt="The MeCCa Gym members celebrating with certificates and medals"
       sizes="(min-width: 768px) 50vw, 100vw"

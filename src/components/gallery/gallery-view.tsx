@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import { Calendar } from "lucide-react"
 import { formatEventDate, listEvents, type GalleryEvent } from "@/lib/gallery"
 import Lightbox from "./lightbox"
+import { LoadingImg } from "@/components/loading-image"
 
 export default function GalleryView() {
   const [events, setEvents] = useState<GalleryEvent[] | null>(null)
@@ -54,8 +55,7 @@ export default function GalleryView() {
                 onClick={() => setOpen({ event, index })}
                 className="group relative aspect-square overflow-hidden rounded-lg border border-gray-800 hover:border-[#33CCCC] transition-colors"
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <LoadingImg
                   src={img.url}
                   alt={`${event.name} – photo ${index + 1}`}
                   loading="lazy"

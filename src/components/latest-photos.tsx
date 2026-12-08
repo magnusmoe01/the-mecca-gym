@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { listEvents, type GalleryImage } from "@/lib/gallery"
+import { LoadingImg } from "@/components/loading-image"
 
 type Photo = GalleryImage & { eventName: string }
 
@@ -48,8 +49,7 @@ export default function LatestPhotos() {
               i === 4 ? "hidden md:block" : ""
             }`}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <LoadingImg
               src={photo.url}
               alt={`Photo from ${photo.eventName}`}
               loading="lazy"

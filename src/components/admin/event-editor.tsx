@@ -16,6 +16,7 @@ import {
 } from "@/lib/gallery"
 import { Button } from "@/components/ui/button"
 import EventFields from "./event-fields"
+import { LoadingImg } from "@/components/loading-image"
 
 type Props = { event: GalleryEvent; onChanged: () => void }
 
@@ -107,11 +108,8 @@ export default function EventEditor({ event, onChanged }: Props) {
         onClick={() => setExpanded(!expanded)}
         aria-expanded={expanded}
       >
-        <div className="h-14 w-14 rounded-md bg-gray-900 overflow-hidden flex-shrink-0">
-          {images[0] && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={images[0].url} alt="" className="h-full w-full object-cover" />
-          )}
+        <div className="relative h-14 w-14 rounded-md bg-gray-900 overflow-hidden flex-shrink-0">
+          {images[0] && <LoadingImg src={images[0].url} className="h-full w-full object-cover" />}
         </div>
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 min-w-0">
@@ -189,8 +187,7 @@ export default function EventEditor({ event, onChanged }: Props) {
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
                 {images.map((img, i) => (
                   <div key={img.path} className="relative group aspect-square rounded-md overflow-hidden bg-gray-900">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={img.url} alt="" className="h-full w-full object-cover" />
+                    <LoadingImg src={img.url} className="h-full w-full object-cover" />
                     {i === 0 && (
                       <span className="absolute top-1 left-1 text-xs bg-[#FF3366] text-white px-2 py-0.5 rounded">
                         Cover
